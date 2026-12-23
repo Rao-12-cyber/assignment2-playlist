@@ -9,7 +9,7 @@ This project includes classes showing a music playlist system. Every `Artist` ha
     java -cp out LabTests
 
 ## 3) Screenshots
-![Main output](docs/screenshots/main.png)
+![Main output](docs/screenshots/Main.png)
 ![Tests passing](docs/screenshots/Tests.png)
 ![Class diagram](docs/classes.png)
 

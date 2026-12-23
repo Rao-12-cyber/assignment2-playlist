@@ -22,7 +22,7 @@ public class Artist {
         }
 
     }
-    public boolean isActivein(int year) {
+    public boolean isActiveIn(int year) {
         return debutYear != 0 && year >= debutYear;
 
 
